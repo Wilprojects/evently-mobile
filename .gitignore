@@ -1,0 +1,21 @@
+
+# Android / Gradle
+**/.gradle/
+**/.kotlin/
+**/build/
+**/local.properties
+**/.idea/
+**/captures/
+**/.cxx/
+*.iml
+
+# Credenciales y configuraciones privadas
+**/.env
+**/.env.*
+!**/.env.example
+**/*.jks
+**/*.keystore
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
